@@ -1,0 +1,48 @@
+{
+    "name": "turtlebytes/contact-form",
+    "description": "Reusable contact form model with status workflow, spam tracking, and soft deletes for Laravel.",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "TurtleBytes LLC"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "illuminate/support": "^11.0|^12.0",
+        "illuminate/database": "^11.0|^12.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^9.0|^10.0",
+        "pestphp/pest": "^3.0|^4.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "TurtleBytes\\ContactForm\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "TurtleBytes\\ContactForm\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "TurtleBytes\\ContactForm\\ContactFormServiceProvider"
+            ],
+            "aliases": {
+                "ContactForm": "TurtleBytes\\ContactForm\\Facades\\ContactForm"
+            }
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true,
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    }
+}
